@@ -28,16 +28,16 @@ install.packages("reshape2")
 library(reshape2) # for "melt()" function (graphs)
 install.packages("betapart")
 library(betapart) # for turnover e nestedness
-install.packages("gridExtra")
-library(gridExtra) # for side-by-side charts
 install.packages("grid")
-library(grid) #per grafici affiancati
+library(grid) # for side-by-side charts
+install.packages("gridExtra")
+library(gridExtra) # for extra stuff
 install.packages("adespatial")
-library(adespatial) #per Whittaker
+library(adespatial) # for Whittaker beta-diversity
 install.packages("geosphere")
-library(geosphere) #per coordinate
+library(geosphere) # for coordinate
 install.packages("cowplot")
-library(cowplot)
+library(cowplot) # for publication-quality figures as an add-on to ggplot
 install.packages("magick")
 library(magick)
 install.packages("ggpattern")
