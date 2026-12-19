@@ -1,29 +1,35 @@
-# Master's thesis on Tropical Mammal Ecology: research script ####
+# Master's thesis on Tropical Mammaliam Ecology: research script ####
+
+# Summary:
+# 01 Data import
+# 02 Species Richness (S)
+
+
 ## Packages ####
 R.version.string # versione di R
 
-install.packages("vegan") # per indici di diversità e curva area/specie di accumulazione (funzioni come "vegdist")
+install.packages("vegan") # for diversity indices and species-area curve and "vegdist()" function
 library(vegan)
-install.packages("dplyr") # per manipolare e riassumere dati
+install.packages("dplyr") # for data manipulation
 library(dplyr)
-install.packages("tidyr") # per trasformare la forma della tabella
+install.packages("tidyr") # for tables manipulation
 library(tidyr)
-install.packages("ggplot2") # per fare grafici
+install.packages("ggplot2") # for graphs
 library(ggplot2)
-install.packages("flexdashboard") #per fare grafici gauge
+install.packages("flexdashboard") # for gauge charts
 library(flexdashboard) 
-install.packages("ggVennDiagram")#per diagrammi di Venn
+install.packages("ggVennDiagram") # for Venn Diagrams
 library(ggVennDiagram)
-install.packages("viridis")#per palette colori
+install.packages("viridis") # for color palettes
 library(viridis)
 install.packages("tidyverse")
-library(tidyverse) #per fare grafici di accumulazione-rarefazione
+library(tidyverse) # for accumulation-rarefaction curves
 install.packages("reshape2")
-library(reshape2) #per funzione "melt" (grafici)
+library(reshape2) # for "melt()" function (graphs)
 install.packages("betapart")
-library(betapart) #per turnover e nestedness
+library(betapart) # for turnover e nestedness
 install.packages("gridExtra")
-library(gridExtra) #per grafici affiancati
+library(gridExtra) # for side-by-side charts
 install.packages("grid")
 library(grid) #per grafici affiancati
 install.packages("adespatial")
