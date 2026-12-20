@@ -1,11 +1,12 @@
 # Master's thesis on Tropical Mammaliam Ecology: research script ####
 
 # Summary:
-# 01 Data import
-# 02 Species Richness (S)
+# 01 Pachages 
+# 02 Data import
+# 03 Species richness (S)
 
 
-## Packages ####
+## 01 Packages ####
 R.version.string # versione di R
 
 install.packages("vegan") # for diversity indices and species-area curve and "vegdist()" function
@@ -37,18 +38,19 @@ library(adespatial) # for Whittaker beta-diversity
 install.packages("geosphere")
 library(geosphere) # for coordinate
 install.packages("cowplot")
-library(cowplot) # for publication-quality figures as an add-on to ggplot
+library(cowplot) # for publication-quality figures, it is as an add-on to ggplot
 install.packages("magick")
-library(magick)
+library(magick) # for advanced graphs and image processing
 install.packages("ggpattern")
-library(ggpattern)  # serve per i pattern nelle barre
+library(ggpattern)  # for patterns in bar charts
 install.packages("patchwork")
-library(patchwork)
+library(patchwork) # to combine different ggplot2 charts into one picture
 
-# Upload tabella dati
-data <- read.csv2("avvistamenti_iracambi.csv")
-data <- data[-c((nrow(data)-1):nrow(data)), ] #rimuove le ultime due righe senza dati
-data <- subset(data, !(species %in% c("dog", "horse"))) #rimuove le categorie "dog" e "horse"
+## 02 Data import ####
+# Upload excel table chart
+data <- read.csv2("avvistamenti_iracambi.csv") # Excel sheet with a list of sightings divided by plot, date and time
+data <- data[-c((nrow(data)-1):nrow(data)), ] # removing the last 2 rows that don't contain data
+data <- subset(data, !(species %in% c("dog", "horse"))) # removing "dog" and "horse" categories
 data <- data %>%
   mutate(station_id = gsub("([a-z]+)0([0-9]+)", "\\1\\2", station_id)) # rimuovo gli zeri dai nomi dei plot, ad esempio da pf01 a pf1 
 getwd() # dove si trova
@@ -58,14 +60,14 @@ str(data)
 # Controllo valori mancanti
 summary(data)
 
-## Ricchezza specifica: ok ####
-# Da lista di osservazioni (giorno/ora/specie) a tabella riassuntiva con sum per station_id e species
+## 03 Species richness (S) ####
+# transforming the total list of sightings into a summary table with columns: station_id and species
 paired_data <- data %>%
   group_by(station_id, species) %>%
   summarise(observations = n()) %>%
   ungroup()
 str(paired_data)
-paired_data$observations <- as.numeric(paired_data$observations) #trasformo la colonna observations da integer a numeric
+paired_data$observations <- as.numeric(paired_data$observations) # trasformo la colonna observations da integer a numeric
 
 # Crea la categoria PF / SE / RE in base al nome della stazione
 paired_data <- paired_data %>%
