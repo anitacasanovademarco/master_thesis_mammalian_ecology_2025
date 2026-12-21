@@ -21,18 +21,20 @@ Associate Professor of Conservation Biology and Biodiversity at the University o
 + testing whether distance is a limiting factor for species presence
 
 ### Methods
-+ + 2 consecutive months of surveying in winter 2025
++ 2 consecutive months of surveying in winter 2025
 + 3 samples on each forest category (Primary Forest, Secondary Forest and Reforested Areas), for a total of 9 plots of 20x20 m size in Iracambi's property, a sampling area of 0.36 ha out of the total of 500 ha
 + 10 new sampling sites previously identified using satellite imagery (Google Earth) along a 7 km stretch that forms a potential wildlife corridor. Spaced approximately 500 ± 200 meters apart, chosen based on their proximity to forest areas and streets that allowed to reach the forest margin. At each site, 4 camera traps were installed about 100 meters from each other
 
 
 ### Findings
 
-+ **17 mammal species** identified through camera-trapping in the area of Iracambi and the forest corridor connecting with the PESB (Serra do Brigadeiro State Park). When contextualised with recent findings (Merelli et al., 2024), the study site clearly maintains a key role in hosting local mammalian diversity, supporting approximately **24 native species**.
++ **17 mammal species** identified through camera-trapping in the area of Iracambi and the forest corridor connecting with the PESB (Serra do Brigadeiro State Park). When contextualised with recent findings (Merelli et al., 2024), the study site clearly maintains a key role in hosting local mammalian diversity, supporting approximately **24 native species**
 
-+  This pool includes the Brazilian endemic  Grey slender opossum (*Marmosops incanus*) and 7 species classified under different extinction risk categories. In Brazil, the Southern river otter (*Lontra longicaudis*) and the Mountain lion (*Puma concolor*) are listed as Near Threatened; the Jaguaroundi (*Herpailurus yagouaroundi*), the Oncilla (*Leopardus tigrinus*) and the Margay (*Leopardus wiedii*) are assessed as Vulnerable; while the Ocelot (*Leopardus pardalis*) and the Common tapeti (*Sylvilagus brasiliensis*) are identified as Endangered.
++  This pool includes the Brazilian endemic  Grey slender opossum (*Marmosops incanus*) and 7 species classified under different extinction risk categories. In Brazil, the Southern river otter (*Lontra longicaudis*) and the Mountain lion (*Puma concolor*) are listed as Near Threatened; the Jaguaroundi (*Herpailurus yagouaroundi*), the Oncilla (*Leopardus tigrinus*) and the Margay (*Leopardus wiedii*) are assessed as Vulnerable; while the Ocelot (*Leopardus pardalis*) and the Common tapeti (*Sylvilagus brasiliensis*) are identified as Endangered
+ + no significant difference in S among forest categories but possible habitat preference for certain species that were never recorded in only one or two forest types
 
-<img width="363" height="217" alt="image" src="https://github.com/user-attachments/assets/656da07a-075f-4423-9631-786486fca387" /> + no significant difference in S among forest categories but possible habitat preference for certain species that were never recorded in only one or two forest types 
+<img width="363" height="217" alt="image" src="https://github.com/user-attachments/assets/656da07a-075f-4423-9631-786486fca387" />
+
 + 3 new species visited the site: the Brazilian guinea pig (*Cavia aperea*), the Northern three-striped opossum (*Marmosops americana*) and the Greater naked-tailed armadillo (*Cabassous tatouay*)
 
 
