@@ -31,7 +31,7 @@ Associate Professor of Conservation Biology and Biodiversity at the University o
 + **17 mammal species** identified through camera-trapping in the area of Iracambi and the forest corridor connecting with the PESB (Serra do Brigadeiro State Park). When contextualised with recent findings (Merelli et al., 2024), the study site clearly maintains a key role in hosting local mammalian diversity, supporting approximately **24 native species**
 
 +  This pool includes the Brazilian endemic  Grey slender opossum (*Marmosops incanus*) and 7 species classified under different extinction risk categories. In Brazil, the Southern river otter (*Lontra longicaudis*) and the Mountain lion (*Puma concolor*) are listed as Near Threatened; the Jaguaroundi (*Herpailurus yagouaroundi*), the Oncilla (*Leopardus tigrinus*) and the Margay (*Leopardus wiedii*) are assessed as Vulnerable; while the Ocelot (*Leopardus pardalis*) and the Common tapeti (*Sylvilagus brasiliensis*) are identified as Endangered
- + no significant difference in S among forest categories but possible habitat preference for certain species that were never recorded in only one or two forest types
+ + no significant difference in S among forest categories but possible habitat preference for some species that were only recorded in certain plots
 
 <img width="363" height="217" alt="image" src="https://github.com/user-attachments/assets/656da07a-075f-4423-9631-786486fca387" />
 
